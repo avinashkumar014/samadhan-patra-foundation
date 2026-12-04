@@ -1,13 +1,14 @@
 import { Link } from 'react-router-dom'
 import { Globe, Camera, BriefcaseBusiness, ArrowUpRight } from 'lucide-react'
 import { focusAreas } from '../data/content'
+import foundationLogo from '../assets/foundation-logo.png'
 
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-main">
         <div className="footer-brand">
-          <Link className="brand brand--footer" to="/"><span className="brand-mark">SP</span><span className="brand-copy"><strong>SAMADHAN PATRA</strong><small>FOUNDATION</small></span></Link>
+          <Link className="brand brand--footer" to="/"><img className="brand-logo" src={foundationLogo} alt="" /><span className="brand-copy"><strong>SAMADHAN PATRA</strong><small>FOUNDATION</small></span></Link>
           <p>A Section 8 nonprofit organization committed to education, sustainable development and community empowerment.</p>
           <div className="socials"><a href="#facebook" aria-label="Facebook"><Globe /></a><a href="#instagram" aria-label="Instagram"><Camera /></a><a href="#linkedin" aria-label="LinkedIn"><BriefcaseBusiness /></a></div>
         </div>

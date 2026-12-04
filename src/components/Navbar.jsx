@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
 import { NavLink, Link } from 'react-router-dom'
+import foundationLogo from '../assets/foundation-logo.png'
 
 const links = [
   ['/', 'Home'], ['/about', 'About Us'], ['/focus-areas', 'Focus Areas'],
@@ -20,7 +21,7 @@ export default function Navbar() {
   return (
     <header className={`navbar ${scrolled ? 'navbar--solid' : ''}`}>
       <Link className="brand" to="/" aria-label="Samadhan Patra Foundation home" onClick={() => setOpen(false)}>
-        <span className="brand-mark">SP</span>
+        <img className="brand-logo" src={foundationLogo} alt="" />
         <span className="brand-copy"><strong>SAMADHAN PATRA</strong><small>FOUNDATION</small></span>
       </Link>
       <nav className={`nav-links ${open ? 'nav-links--open' : ''}`} aria-label="Main navigation">

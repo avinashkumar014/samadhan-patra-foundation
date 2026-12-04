@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
 import { NavLink, Link } from 'react-router-dom'
-import foundationLogo from '../assets/foundation-logo.png'
+import foundationLogo from '../assets/foundation-logo-circle.png'
 
 const links = [
   ['/', 'Home'], ['/about', 'About Us'], ['/focus-areas', 'Focus Areas'],

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Globe, Camera, BriefcaseBusiness, ArrowUpRight } from 'lucide-react'
 import { focusAreas } from '../data/content'
-import foundationLogo from '../assets/foundation-logo.png'
+import foundationLogo from '../assets/foundation-logo-circle.png'
 
 export default function Footer() {
   return (
